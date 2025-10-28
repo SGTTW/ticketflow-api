@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "1761651002083q7om20dfj",
+      "name": "SG",
+      "email": "adeniyisegun025@gmail.com",
+      "password": "$2b$10$zspnRqmmufI5eHDUn2v03eciCRsjATU1ebtsQraMqzVAIUlYxQjxq",
+      "createdAt": "2025-10-28T11:30:02.084Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "1761666775047m6vkl4l8l",
+      "title": "weddings",
+      "description": "wed",
+      "status": "open",
+      "priority": "medium",
+      "userId": "1761651002083q7om20dfj",
+      "createdAt": "2025-10-28T15:52:55.047Z",
+      "updatedAt": "2025-10-28T15:52:59.800Z"
+    }
+  ]
+}
